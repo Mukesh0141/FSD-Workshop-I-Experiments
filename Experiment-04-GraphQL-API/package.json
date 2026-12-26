@@ -1,0 +1,17 @@
+{
+  "name": "exp04-graphql",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Experiment 04: Building a Basic GraphQL API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "express-graphql": "^0.12.0",
+    "graphql": "^15.8.0"
+  },
+  "author": "Mukesh Gupta",
+  "license": "ISC"
+}
