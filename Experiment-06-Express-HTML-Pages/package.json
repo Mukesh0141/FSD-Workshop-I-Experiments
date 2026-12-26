@@ -1,0 +1,15 @@
+{
+  "name": "exp06-express-pages",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Experiment 06: Express Server Serving Separate HTML Pages",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "author": "Mukesh Gupta",
+  "license": "ISC"
+}
